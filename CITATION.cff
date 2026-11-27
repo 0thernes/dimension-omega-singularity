@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you reference this visualization workbench or catalog, please cite it as below."
+title: "DIMENSION Omega: 6-DOF Non-Euclidean Quantum & Living Liquid Neural Manifold 3D World"
+type: software
+version: "5.4.0"
+date-released: "2026-11-05"
+repository-code: "https://github.com/0thernes/dimension-omega-singularity"
+url: "https://0thernes.github.io/dimension-omega-singularity/"
+authors:
+  - family-names: "Donahue"
+    given-names: "Alexander Stephen"
+    orcid: "https://orcid.org/0009-0006-8168-9648"
+    affiliation: "Independent Researcher, 0thernes, Spokane, WA, USA"
+    email: "0_0@0thernes.art"
+abstract: >-
+  Static browser-based WebGL2 and WebAudio 6-DOF non-Euclidean manifold and
+  artificial-life visualization workbench documenting 3,000 coupled classical
+  simulation mechanisms across 60 domains. Biological, cognitive, and quantum
+  terminology refers strictly to classical mathematical operators and indicator-only
+  telemetry proxies. Developed with AI coding assistance under human direction;
+  not peer-reviewed.
+keywords:
+  - artificial-life
+  - webgl2
+  - neural-manifold
+  - visualization
+  - simulation

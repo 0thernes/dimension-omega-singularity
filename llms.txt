@@ -1,0 +1,25 @@
+# dimension-omega-singularity
+
+> Static WebGL2 and WebAudio 6-DOF non-Euclidean manifold and artificial-life visualization workbench (v5.4.0). Built and documented to the Build Standard for LLMs v1.2.0.
+
+Start with AGENTS.md for commands and rules.
+
+## Agent instructions
+
+- [AGENTS.md](AGENTS.md): canonical agent instructions, hard rules, scientific honesty, and privacy rules
+
+## Project docs
+
+- [README.md](README.md): purpose, quickstart, verification, and AI disclosure
+- [CLAIMS.md](CLAIMS.md): scoped claims ledger mapped to verification commands and refutation criteria
+- [LIMITATIONS.md](LIMITATIONS.md): real-vs-metaphor boundary, browser/CDN constraints, and open gaps
+- [REPLICATION.md](REPLICATION.md): clean-clone local serving and static verification protocol
+- [SECURITY.md](SECURITY.md): static security boundary and private vulnerability reporting
+- [CHANGELOG.md](CHANGELOG.md): commit-backed release history
+- [CITATION.cff](CITATION.cff): machine-readable citation metadata
+
+## Technical Catalog Reports
+
+- [TSOTCHKE_1000_BIOLOGIC_SUBSTRATES_REPORT.md](TSOTCHKE_1000_BIOLOGIC_SUBSTRATES_REPORT.md): Domains D01-D20 (#0001-#1000)
+- [SUPER_INTELLIGENCE_1000_HIGH_WEIRDNESS_REPORT.md](SUPER_INTELLIGENCE_1000_HIGH_WEIRDNESS_REPORT.md): Domains D21-D40 (#1001-#2000)
+- [ALIFE_CONSCIOUSNESS_1000_CREATURE_REPORT.md](ALIFE_CONSCIOUSNESS_1000_CREATURE_REPORT.md): Domains D41-D60 (#2001-#3000)

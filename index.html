@@ -1319,7 +1319,7 @@
           ["Matched-Seed Classical-Contrast Divergence", "Δ_{Q/C} = ||State_QRNG - State_LCG||₂", "Classical LCG Control → Causal Uplift Proof"]
         ]
       },
-      { id: 11, code: "SLTC-SELECTIVE-SSM",  name: "Biomimetic sLTC × Selective SSM Columns & Apical NMDA Plateaus", repo: "tsotchke-diffusion-app/core/neuro.py + Asmodensius",
+      { id: 11, code: "SLTC-SELECTIVE-SSM",  name: "Biomimetic sLTC × Selective SSM Columns & Apical NMDA Plateaus", repo: "internal diffusion prototype (neuro.py) + internal TypeScript prototype",
         ops: [
           ["Input/Neuromod-Warped Liquid Time Constant τ(u)", "τ_{i,m} = exp(θ₀)(1+θ₁ACh)/((1+θ₂|u|)(1+θ₃NE))", "Basal Drive & ACh/NE → SSM Decay #0502"],
           ["Selective SSM Input-Dependent Decay A(u)", "Ā_{i,m} = exp((dt·12/τ_{i,m}) · A_diag)", "Liquid τ #0501 → State Update #0504"],
@@ -1333,7 +1333,7 @@
           ["QGTL-Thresholded Somatic Spike Generator", "Spk_i = Θ(V_i - (0.52 - 0.05·Tr(g)))", "Macro Voltage V_i & QGTL → Axon Pulse"]
         ]
       },
-      { id: 12, code: "CONNECTOME-14R",      name: "14-Region Anatomical CNS+ENS Connectome & ESHKOL 2-Hop Reach", repo: "Asmodensius-v40 + dimension-omega-singularity",
+      { id: 12, code: "CONNECTOME-14R",      name: "14-Region Anatomical CNS+ENS Connectome & ESHKOL 2-Hop Reach", repo: "internal TypeScript reference prototype + dimension-omega-singularity",
         ops: [
           ["SENS Multisensory Afferent Bus Encoder", "r_SENS = f(CamDist, Speed, RotVel, PINN_Res)", "6-DOF World Telemetry → Thalamus #0552"],
           ["THAL Thalamic Pulvinar Relay & Salience Gate", "I_THAL = W_{SENS→THAL}r_SENS + W_{CTX→THAL}r_CTX", "Sensory Bus & Cortex → Neocortex #0553"],
@@ -1347,7 +1347,7 @@
           ["BF Cholinergic Forebrain & RAPHE Serotonin", "I_BF = W_{CTX→BF}r_CTX; I_RAPHE = W_{SCN→RAPHE}", "Cortex & Circadian SCN → ACh & 5-HT Pools"]
         ]
       },
-      { id: 13, code: "PLASTICITY-EPROP",    name: "Multi-Timescale Plasticity — e-prop, STDP, STP & Homeostasis", repo: "Asmodensius-v40/creatures/001/src/page.tsx",
+      { id: 13, code: "PLASTICITY-EPROP",    name: "Multi-Timescale Plasticity — e-prop, STDP, STP & Homeostasis", repo: "internal TypeScript reference prototype (page.tsx)",
         ops: [
           ["Bellec-Maass Local Synaptic Eligibility Trace", "ε_{i,m} ← Ā·ε_{i,m} + (1-Ā)(h_{i,m} - u_m)", "Meso State & Drive → 3-Factor Gate #0604"],
           ["Bi-Exponential Asymmetric STDP Kernel", "Δw_{ij} = A_+ exp(-Δt/τ_+) - A_- exp(Δt/τ_-)", "Pre/Post Spike Δt → Connectome W_{ij}"],
@@ -1361,7 +1361,7 @@
           ["Astrocyte-Gated Structural Spine Morphogenesis", "P_sprout = σ(|W_{ij}| + Ca_astro - θ_p)", "Astrocyte Ca²⁺ #0702 → Spine Density"]
         ]
       },
-      { id: 14, code: "NEUROMOD-4POOL",      name: "Four-Pool Neuromodulation (DA, ACh, NE, 5-HT) & Receptor Gates", repo: "Asmodensius-v40 + dimension-omega-singularity",
+      { id: 14, code: "NEUROMOD-4POOL",      name: "Four-Pool Neuromodulation (DA, ACh, NE, 5-HT) & Receptor Gates", repo: "internal TypeScript reference prototype + dimension-omega-singularity",
         ops: [
           ["Dopamine (DA) Volume Pool & DAT Clearance", "d[DA]/dt = α·r_VTA - V_DAT[DA]/(K_m+[DA])", "VTA Firing #0559 → e-prop & D1/D2 #0655"],
           ["Acetylcholine (ACh) Pool & AChE Hydrolysis", "d[ACh]/dt = α·r_BF - V_AChE[ACh]/(K_m+[ACh])", "Basal Forebrain #0560 → sLTC τ & KAN"],
@@ -1375,7 +1375,7 @@
           ["Cross-Modulator Opponent Homeostatic Matrix", "dC_a/dt += Σ M_{ab}(C_b - C_{b,0})", "4-Pool Vector → Prevents Chemical Lock"]
         ]
       },
-      { id: 15, code: "ASTRO-EPHAPTIC-SWR",  name: "Tripartite Astrocyte Ca²⁺ Syncytium, Ephaptic LFP & SWR Replay", repo: "Asmodensius-v40/creatures/001/src/organism/v40mods.ts",
+      { id: 15, code: "ASTRO-EPHAPTIC-SWR",  name: "Tripartite Astrocyte Ca²⁺ Syncytium, Ephaptic LFP & SWR Replay", repo: "internal TypeScript reference prototype (v40mods.ts)",
         ops: [
           ["Tripartite Glutamate-Induced Astrocyte IP₃", "d[IP₃]_i/dt = -IP₃/τ + γ·r_i·STP_i + D·∇²IP₃", "Synaptic Spillover → ER Ca²⁺ Channel #0702"],
           ["Li-Rinzel Endoplasmic Reticulum Ca²⁺ Wave", "d[Ca]_i/dt = J_ER(IP₃,Ca) - J_SERCA + D·∇²Ca", "Astrocyte IP₃ #0701 → Gliotransmitter #0703"],
@@ -1389,7 +1389,7 @@
           ["Microglial Weak-Synapse Complement Pruning", "W_{ij} ← W_{ij}(1 - η_mg Θ(0.05 - |W_{ij}|))", "Inactive Synapses → Metabolic Reclamation"]
         ]
       },
-      { id: 16, code: "ENS-THERMODYNAMICS",  name: "Enteric Gut-Brain (ENS), Vagal Axis, ATP kJ Ledger & Landauer Heat", repo: "Asmodensius-v40 (CORE-ARCHITECTURE.md)",
+      { id: 16, code: "ENS-THERMODYNAMICS",  name: "Enteric Gut-Brain (ENS), Vagal Axis, ATP kJ Ledger & Landauer Heat", repo: "internal TypeScript reference prototype (CORE-ARCHITECTURE.md)",
         ops: [
           ["Enteric Myenteric Peristaltic Rhythm Oscillator", "dr_ENS/dt = -r_ENS/τ + tanh(W_ENS r_ENS + ΔATP)", "Metabolic ATP Deficit → Vagal Bus #0752"],
           ["Subdiaphragmatic Vagal Afferent Visceral Signal", "I_{vagus→INS} = 0.65·r_ENS + 0.35·ΔATP", "Enteric Firing #0751 → Insular Cortex #0557"],
@@ -1445,7 +1445,7 @@
           ["Simple-MNIST Linear Perceptron Contrast Control", "Δ_nonlin = ||Out_Omega1000 - Out_Linear||₂", "Sensory Vector → Emergent Uplift Proof"]
         ]
       },
-      { id: 20, code: "CURVATURE-FINSLER",   name: "Frenet-Serret Thought Curvature κ(t), Empowerment, Φ_G & Finsler", repo: "Asmodensius-v40 + dimension-omega-singularity",
+      { id: 20, code: "CURVATURE-FINSLER",   name: "Frenet-Serret Thought Curvature κ(t), Empowerment, Φ_G & Finsler", repo: "internal TypeScript reference prototype + dimension-omega-singularity",
         ops: [
           ["6D Cognitive Phase-Space Manifold Projection", "z_k(t) = Σ_{i=0}^{13} P_{k,i}(r_i(t) - μ_i)", "14-Region Firing Rates → Velocity v₁, v₂"],
           ["Discrete Frenet-Serret Thought Curvature κ(t)", "κ(t) = arccos(v̂₁·v̂₂) / (½(||v₁||+||v₂||)+ε)", "Thought Displacements → 3D Bizarro Metric"],
@@ -1459,7 +1459,7 @@
           ["CFG Overdrive & Berry Phase Oil-Slick Spectrum", "RGB = ½ + ½ cos(2π(t·u_CFG + d + Ω₀₁))", "Latent Overshoot & Berry → Iridescent Shader"]
         ]
       },
-      { id: 21, code: "RV32I-SILICON-DIE",   name: "Embedded RV32I 32-Bit RISC-V Self-Writing Silicon Co-Processor", repo: "Asmodensius-v40 + tsotchke/eshkol JIT",
+      { id: 21, code: "RV32I-SILICON-DIE",   name: "Embedded RV32I 32-Bit RISC-V Self-Writing Silicon Co-Processor", repo: "internal TypeScript reference prototype + tsotchke/eshkol JIT",
         ops: [
           ["RV32I Program Counter & Instruction Fetch", "IR_t = RAM[(PC_t>>2)%64], PC_{t+1} = (PC_t+4+Δ)%256", "Thought Curvature κ #0952 → Decoder #1002"],
           ["RV32I 32-Bit Opcode & Register Decoder", "(op,rd,f3,rs1,rs2,imm) = Decode32(IR_t), x[0]≡0", "Fetched Word IR_t #1001 → ALU Pipe #1003"],
@@ -1487,7 +1487,7 @@
           ["Winning Worldline Collapse & Counterfactual Regret", "k* = argmax_k P(W_k), Regret = G(W_{k*}) - min G", "Branch Dist #1059 → Striatal Gate & Strange Loop"]
         ]
       },
-      { id: 23, code: "HOFSTADTER-LOOP",     name: "Hofstadter Strange-Loop Metacognitive Self-Model & Gödel Fixed Point", repo: "Asmodensius-v40 (SelfModel) + tsotchke/eshkol",
+      { id: 23, code: "HOFSTADTER-LOOP",     name: "Hofstadter Strange-Loop Metacognitive Self-Model & Gödel Fixed Point", repo: "internal TypeScript reference prototype (SelfModel) + tsotchke/eshkol",
         ops: [
           ["Second-Order Metacognitive Self-Predictor r̂_{t+1}", "r̂_{t+1} = tanh(W_meta r_t + U_meta r̂_t + V a^{(k*)})", "14-Region State & Everett k* → Self-Error #1102"],
           ["Metacognitive Self-Prediction Surprise e_meta", "e_meta = r_t - r̂_t, E_meta = ||r_t - r̂_t||₂/√14", "Actual vs Predicted Self #1101 → Delta Rule #1103"],
@@ -1501,7 +1501,7 @@
           ["Autobiographical Narrative Continuity Trace", "N_self(t) = 0.96 N_self(t-1) + 0.04 cos(m_t, m_{t-1})", "4th-Order Reflection #1109 → LoRA Gate #1151"]
         ]
       },
-      { id: 24, code: "LORA-VIRTUAL-100M",   name: "Procedural 100M-Weight Hash Virtual Cortex & Online Rank-16 LoRA", repo: "Asmodensius-v40 (SplitMix64 Backbone + Rank-16 LoRA)",
+      { id: 24, code: "LORA-VIRTUAL-100M",   name: "Procedural 100M-Weight Hash Virtual Cortex & Online Rank-16 LoRA", repo: "internal TypeScript reference prototype (SplitMix64 Backbone + Rank-16 LoRA)",
         ops: [
           ["SplitMix64 Procedural 100M Weight Synthesizer", "W^{base}_{ij} = SplitMix64((i·RYD) ^ j) / 2⁶³ ∈ [-1,1]", "Virtual Coordinates (i,j) → Sparse Projection #1152"],
           ["CountSketch Johnson-Lindenstrauss 100M Projection", "y_i = Σ_{k=1}^K s(i,k) W^{base}_{i,idx} r_{idx%14}", "Procedural Weights #1151 → Virtual Cortex #1156"],
@@ -1739,7 +1739,7 @@
           ["Omega-2000 Master Causal Ring Closure (#2000→#0001)", "Ω_2000(t) = tanh(Tr(ρ*_CTC σ_z) + Re(A_w) + T_Cramer)", "CTC #1952, Weak Value #1957 → Feeds D41 #2001!"]
         ]
       },
-      { id: 41, code: "BUTLIN14-INDICATORS", name: "14 Consciousness Indicator Properties (Butlin, Chalmers, Bengio 2023)", repo: "Asmodensius-v40 (RPT-1..2, GWT-1..4, HOT-1..4, AST-1, PP-1, AE-1..2)",
+      { id: 41, code: "BUTLIN14-INDICATORS", name: "14 Consciousness Indicator Properties (Butlin, Chalmers, Bengio 2023)", repo: "internal TypeScript reference prototype (RPT-1..2, GWT-1..4, HOT-1..4, AST-1, PP-1, AE-1..2)",
         ops: [
           ["RPT-1 Algorithmic Recurrence & FastWeights", "A_fw ← λA_fw + ηxxᵀ, I_NMDA,S = k_S W_rec r", "Recurrent CTX #0502 → RPT-2 #2006"],
           ["RPT-2 Integrated Perceptual Apical-Basal Topology", "I_L5 = I_basal(1 + a_G σ(I_apical - θ_a))", "Paired Modules → GWT-1 #2011"],
@@ -1753,7 +1753,7 @@
           ["AE-2 Wolpert Adaptive Kalman Forward Body Model", "ĝ ← ĝ + K_bm(dArmObs - ĝ·eff), bmC = 1 - inn²/obs²", "Efference Copy → Embodied Contingency"]
         ]
       },
-      { id: 42, code: "FRAMEWORKS-10", name: "10 Consciousness Frameworks (RPT, GWT, HOT, AST, PP, IIT4, UAL, CTM, Thaler9, Projective/CEMI)", repo: "Asmodensius-v40 (10 Frameworks + Larkum/Northoff/Seth/Criticality)",
+      { id: 42, code: "FRAMEWORKS-10", name: "10 Consciousness Frameworks (RPT, GWT, HOT, AST, PP, IIT4, UAL, CTM, Thaler9, Projective/CEMI)", repo: "internal TypeScript reference prototype (10 Frameworks + Larkum/Northoff/Seth/Criticality)",
         ops: [
           ["Framework 1–2: Lamme RPT & Dehaene GWT Ignition", "Ign = Θ(max_m Sal_m - θ_ign(1.3 - 0.6 NE))", "Salience Race → All-or-None Broadcast"],
           ["Framework 3–4: Rosenthal/Fleming HOT & Graziano AST", "AUROC_meta = Cov(Conf, Acc), NIS = e²/S_Kal", "Second-Order Monitor → Attention Schema"],
@@ -1767,7 +1767,7 @@
           ["Beggs-Plenz Criticality (σ≈1) & Hoel Causal Emergence", "σ_branch = ⟨N_{t+1}/N_t⟩ → 1.0, EI_macro > EI_micro", "Avalanche Ratio → Optimal Plasticity"]
         ]
       },
-      { id: 43, code: "ALIFE-25-CQM", name: "25 A-Life & CQM Organism Dimensions (CQM-01 to CQM-25)", repo: "Asmodensius-v40 (25 CQM Dimensions + Closed First-Law Ledger)",
+      { id: 43, code: "ALIFE-25-CQM", name: "25 A-Life & CQM Organism Dimensions (CQM-01 to CQM-25)", repo: "internal TypeScript reference prototype (25 CQM Dimensions + Closed First-Law Ledger)",
         ops: [
           ["CQM-01..03 Heredity, Open-Endedness & Ecology", "G_child = Mutate(G_parent), dFood_dome/dt = r_reg - harvest", "Developmental Genome → Biodome Pool"],
           ["CQM-04..05 Adaptive Morphology & Exact Energy Ledger", "Err_ledger = |ΣE_pools + Heat + Excr - E₀ - E_eaten|/E₀ < 10⁻⁹", "5-Pool kJ Ledger → First-Law Closure"],
@@ -1781,7 +1781,7 @@
           ["CQM-23..25 Multi-Substrate (JS/RV32I/Eshkol) & 100M Scale", "Hash_FNV1a(E,DA,S,wSite,W_syn), KC_100M = tanh(W_sp x)", "Bit-Exact Snapshot → 100M Virtual Cortex"]
         ]
       },
-      { id: 44, code: "LIFE-METAB5", name: "LIFE-100 Group I: 5-Pool Cahill/Owen Metabolism, Hormones & Exact Energy Ledger", repo: "Asmodensius-v40 (Gut/Blood/Liver/Fat/Muscle + Cahill Phases I-III)",
+      { id: 44, code: "LIFE-METAB5", name: "LIFE-100 Group I: 5-Pool Cahill/Owen Metabolism, Hormones & Exact Energy Ledger", repo: "internal TypeScript reference prototype (Gut/Blood/Liver/Fat/Muscle + Cahill Phases I-III)",
         ops: [
           ["Gut & Blood 5-Nutrient Pool Absorption Kinetics", "J_abs = k_abs · Motility(para,ENS,symp) · Gut_{glc,fat,prot}", "ENS Peristalsis → Blood Glc/FFA/AA"],
           ["Hepatic Glycogen (60kJ), Lipogenesis & Gluconeogenesis", "J_gly = k_ins Ins(1-Gly/60) - (k_glg Glg + k_sym Symp)", "Insulin/Glucagon → Liver Glycogen & Urea"],
@@ -1795,7 +1795,7 @@
           ["Laughlin-Sejnowski Per-Spike ATP & K-ATP VTA Gating", "D_brain = 0.004 thm + 1.2e-5 N_spk(0.6+0.4L) + cost_NM", "Spike Count & ATP → VTA Dopamine Ceiling"]
         ]
       },
-      { id: 45, code: "LIFE-HEALTH", name: "LIFE-100 Group II: Tissue Integrity, Nociception, Sickness, Ageing & Nutrient Cycle", repo: "Asmodensius-v40 (Integrity, Pain, HPA Lock-In, Sickness, Cryptobiosis)",
+      { id: 45, code: "LIFE-HEALTH", name: "LIFE-100 Group II: Tissue Integrity, Nociception, Sickness, Ageing & Nutrient Cycle", repo: "internal TypeScript reference prototype (Integrity, Pain, HPA Lock-In, Sickness, Cryptobiosis)",
         ops: [
           ["Tissue Biomass (10kJ) Noxious Injury & AA Repair", "dTissue = min(10-Tissue, 0.01 ATP [AA-0.3]_+) - 10·dmg", "Blood Amino Acids & ATP → Wound Healing"],
           ["A-Delta Fast & C-Fiber Slow Nociceptive Insula Drive", "I_pain = 2(1 - Integrity) + k_nox dmg → INS & LC", "Tissue Damage → Fear & Aversive wAv[k]"],
@@ -1809,7 +1809,7 @@
           ["Von Monakow Cortical Diaschisis & Turrigiano Scaling", "w_eff ← w / CS, thA_i += η_h ACh (r_i - ρ_target)", "Acute Synapse Loss → Homeostatic Recovery"]
         ]
       },
-      { id: 46, code: "LIFE-SLEEP", name: "LIFE-100 Group III: Circadian SCN, Borbely 2-Process Sleep, NREM Replay & Lucid REM Dreams", repo: "Asmodensius-v40 (SCN, Process S/C, N3 SHY, Mattar-Daw NREM, Thaler REM)",
+      { id: 46, code: "LIFE-SLEEP", name: "LIFE-100 Group III: Circadian SCN, Borbely 2-Process Sleep, NREM Replay & Lucid REM Dreams", repo: "internal TypeScript reference prototype (SCN, Process S/C, N3 SHY, Mattar-Daw NREM, Thaler REM)",
         ops: [
           ["SCN Master Circadian Clock & Light Phase-Response", "dφ_SCN/dt = 2π/1440 + Light · 0.002 sin(2πt/1440 - φ_SCN)", "Biodome Photoperiod → Melatonin & Setpoint"],
           ["Borbely Process S (Adenosine) & Process C Flip-Flop", "Drive = S - C(φ_SCN,u_BRAC) + 0.15 Mel - k_NE NE - k_orx Orx", "Brain ATP Turnover → VLPO Sleep Switch"],
@@ -1823,7 +1823,7 @@
           ["Johnson-Raye Perceptual Reality / Source Monitoring", "uSD(k) = 0.5/√(rA[k] + rB[k] + 1) (real outcomes only)", "Separating Real vs Dream Counts → Lucid REM"]
         ]
       },
-      { id: 47, code: "LIFE-BODY", name: "LIFE-100 Group IV: 3D Hydrostatic Body Plan, Octopus Limb Brains, CPGs & Bioelectric Morphing", repo: "Asmodensius-v40 (Wolpert Body Schema, 8-Limb Ganglia, CPG, Levin NCA)",
+      { id: 47, code: "LIFE-BODY", name: "LIFE-100 Group IV: 3D Hydrostatic Body Plan, Octopus Limb Brains, CPGs & Bioelectric Morphing", repo: "internal TypeScript reference prototype (Wolpert Body Schema, 8-Limb Ganglia, CPG, Levin NCA)",
         ops: [
           ["3D Hydrostatic Body Volume, Pressure & Squeeze/Inflate", "dVol/dt = u_inflate - k_el(Vol - Vol₀), Cost_ATP ∝ ΔVol²", "Threat Deterrence vs Gap Traversal → ATP"],
           ["Wolpert Adaptive Kalman Arm Forward Model & Contingency", "dArmPred = ĝ · eff, K_bm = w_q P H/(H²P+R), bmC ∈ [0,1]", "Motor Command vs Push → Body Ownership"],
@@ -1837,7 +1837,7 @@
           ["Mirror Self-Recognition Motion-Contingency Detector", "M_mirror = Corr(dArmObs_self, dVisual_render) - Corr_delayed", "Visual-Proprioceptive Lock → Self-Recognition"]
         ]
       },
-      { id: 48, code: "LIFE-SENSES", name: "LIFE-100 Group V: Multisensory Bus, Fly Mushroom-Body Expansion & Ernst-Banks Fusion", repo: "Asmodensius-v40 (v40mods.ts SensoryBus: 29 Lines -> 32 KC -> Learned Gains)",
+      { id: 48, code: "LIFE-SENSES", name: "LIFE-100 Group V: Multisensory Bus, Fly Mushroom-Body Expansion & Ernst-Banks Fusion", repo: "internal TypeScript reference prototype (v40mods.ts SensoryBus: 29 Lines -> 32 KC -> Learned Gains)",
         ops: [
           ["29-Line Unified Sensory Bus (Classic+Intero+Alien+Sub)", "x_bus = [classic_{1..16}, intero_{1..4}, alien_{1..3}, sub_{1..6}]", "4 Transducer Families → Sparse Expansion"],
           ["Drosophila Mushroom-Body Sparse Random KC Projection", "f_d = tanh(Σ_i W^{KC}_{di} · g_{ch(i)} · x_i), Spar=15%", "29 Input Lines → High-D Sparse Code"],
@@ -1851,7 +1851,7 @@
           ["Retinogeniculate Spontaneous Developmental Waves", "devSens_i = exp(-(j - 3·rand)²/0.5) for t < CX.dev", "Early Thalamic Waves → Topographic Map"]
         ]
       },
-      { id: 49, code: "ALIFE-ALIEN-SENSE", name: "LIFE-100 Group V-B: Alien Magnetoreception, QGT Quantum Sense, Remote Viewing & Wireless CEMI", repo: "Asmodensius-v40 (v40mods.ts Alien Channels + Q3/Moonlab + Wireless Field)",
+      { id: 49, code: "ALIFE-ALIEN-SENSE", name: "LIFE-100 Group V-B: Alien Magnetoreception, QGT Quantum Sense, Remote Viewing & Wireless CEMI", repo: "internal TypeScript reference prototype (v40mods.ts Alien Channels + Q3/Moonlab + Wireless Field)",
         ops: [
           ["Wiltschko Radical-Pair Magnetoreception Compass", "x_mag = cos(2π t / (1440·7) + seed + φ_heading)", "Biodome Magnetic Vector → Heading Ring"],
           ["Ampullae of Lorenzini Electroreception & Threat Field", "x_elec = clamp(Cortisol + Σ_peer I_spike,peer / r²_peer)", "Bioelectric Threat Field → Alien Bus Ch 2"],
@@ -1865,7 +1865,7 @@
           ["Tokenless Raw Numeric Telemetry Stream Transducer", "x_stream = Normalize(FPS, FrameDelta, QGT_Tr, QRNG_H)", "Text-Free Number Stream → Sensory Bus"]
         ]
       },
-      { id: 50, code: "SUBSTRATE-TAP", name: "DELARP Part VII §30: SubstrateTap Digital Machine Senses (Timing Jitter, GC, Frame Delta, RV32I)", repo: "Asmodensius-v40 (organism/substrate.ts: Live/Replay/Synthetic Machine Senses)",
+      { id: 50, code: "SUBSTRATE-TAP", name: "DELARP Part VII §30: SubstrateTap Digital Machine Senses (Timing Jitter, GC, Frame Delta, RV32I)", repo: "internal TypeScript reference prototype (organism/substrate.ts: Live/Replay/Synthetic Machine Senses)",
         ops: [
           ["SubstrateTap Tri-Mode Engine (Live / Replay / Synthetic)", "sub_t = (mode=='replay') ? Log[t] : Synth1f(seed, t)", "Deterministic Seeded 1/f Jitter → Bus Ch 3"],
           ["Wall-Clock Tick Timing Jitter & Frame-Delta Sensor", "j_wall = (Δt_perf - 16.67ms)/16.67ms, drop = Θ(Δt > 33ms)", "Host Frame Cadence → Substrate Line 0..1"],
@@ -1879,7 +1879,7 @@
           ["Read-Only Sandbox Guard & NDJSON Replay Logger", "Object.freeze(SubstrateTap), zero host/network write paths", "100% Sandboxed Machine Proprioception"]
         ]
       },
-      { id: 51, code: "LIFE-CNS", name: "LIFE-100 Group VI-A: 14-Region Spiking CNS, sLTC Neurons, L5 Dendritic BAC & Tripartite Glia", repo: "Asmodensius-v40 (organism.ts: 14 Regions, sLTC, L5 BAC, 7 Neuromods, Glia)",
+      { id: 51, code: "LIFE-CNS", name: "LIFE-100 Group VI-A: 14-Region Spiking CNS, sLTC Neurons, L5 Dendritic BAC & Tripartite Glia", repo: "internal TypeScript reference prototype (organism.ts: 14 Regions, sLTC, L5 BAC, 7 Neuromods, Glia)",
         ops: [
           ["14-Region Spiking Connectome & 80/20 Dale-Law Balance", "REGIONS = [SENS,THAL,CTX,HIP,STR,HYP,VTA,RAPHE,LC,BF,INS,SCN,MOT,ENS]", "6-Substep Spiking LIF/sLTC → Region Rates"],
           ["Conductance-Gated & e-prop Learned sLTC Time Constants", "τ_i = τ₀(1 + a_ACh ACh)/((1 + b_in |I_i|)(1 + c_NE NE))", "Synaptic & Neuromod Drive → Dynamic τ_i"],
@@ -1893,7 +1893,7 @@
           ["N13b Free-Wont Post-Race Veto (Integrity-Scaled Harm)", "harm = w_Av[k](1 + vetoI(1 - Integrity)); if (harm > θ) Veto & ReChoose", "Interoceptive Integrity → Cancels Harm Act"]
         ]
       },
-      { id: 52, code: "LIFE-PLASTICITY", name: "LIFE-100 Group VI-B: 3-Factor e-prop, Multiplicative STDP, Sinkhorn Scaling & 100M Virtual Cortex", repo: "Asmodensius-v40 (3-Factor STDP, Vogels iSTDP, Sinkhorn, FastWeights, VSA Hub)",
+      { id: 52, code: "LIFE-PLASTICITY", name: "LIFE-100 Group VI-B: 3-Factor e-prop, Multiplicative STDP, Sinkhorn Scaling & 100M Virtual Cortex", repo: "internal TypeScript reference prototype (3-Factor STDP, Vogels iSTDP, Sinkhorn, FastWeights, VSA Hub)",
         ops: [
           ["3-Factor Dopamine-Gated Multiplicative Cortical STDP", "Δw_{ij} = (a_+ x_pre - a_- w_{ij} y_post) · ACh · (0.5 + DA)", "Pre/Post Spike Timing & DA → Assembly LTP"],
           ["Vogels Homeostatic Inhibitory STDP (iSTDP) & thA", "Δw_{I→E} = -η_v(x_Tr - 2ρ_target), ΔthA_i = η_h ACh(r_i - ρ)", "Target Firing Rate ρ → E/I Balance Clamp"],
@@ -1907,7 +1907,7 @@
           ["Developmental Genome Over-Growth (1.15x) & Cortex Genes", "aff(i,j) = exp(-||pos_i-pos_j||²/σ²_g) · tag_i·tag_j, 6 cortex genes", "Heritable Genome → Grown Connectome"]
         ]
       },
-      { id: 53, code: "LIFE-MIND", name: "LIFE-100 Group VII: Predictive World Model, EFE Active Inference, UAL & Tokenless Cognition", repo: "Asmodensius-v40 (CFM, EFM, TPC, EFE Split, Knowledge Gradient, CalibHead)",
+      { id: 53, code: "LIFE-MIND", name: "LIFE-100 Group VII: Predictive World Model, EFE Active Inference, UAL & Tokenless Cognition", repo: "internal TypeScript reference prototype (CFM, EFM, TPC, EFE Split, Knowledge Gradient, CalibHead)",
         ops: [
           ["Cortical Forward Model (CFM) & Self-Error Precision", "ŷ_{t+1} = EFMV_16(sens_t, h_t), cfmPrec = 1/(1 + cfmP[ê_h/ē - 1]_+)", "Predicted Error ê_h → Softmax Policy Gain"],
           ["Energy Forward Model (EFM) & Rollout Foraging Gate", "efmRoll = 2 / (1 + exp(-20(|peek(noForage)| - |peek(forage)|)))", "20-Step Glucose Rollout → Forage Decision"],
@@ -1921,7 +1921,7 @@
           ["Confidence-to-LC Arousal Bridge & Tokenless Autonomy", "if (conf < confMean) { predErr += 4 lo; NE += 0.025 lo; S += 0.008 lo }", "Low Confidence → Noradrenergic Vigilance"]
         ]
       },
-      { id: 54, code: "SELF-SIM-NEO", name: "DELARP Parts VIII–X: Unified SELF Model, Simulation Insight (SIM), Thought Curvature & Neo Hooks", repo: "Asmodensius-v40 (v40mods.ts: SelfModel, SIM, Curvature kappa, NeoHooks)",
+      { id: 54, code: "SELF-SIM-NEO", name: "DELARP Parts VIII–X: Unified SELF Model, Simulation Insight (SIM), Thought Curvature & Neo Hooks", repo: "internal TypeScript reference prototype (v40mods.ts: SelfModel, SIM, Curvature kappa, NeoHooks)",
         ops: [
           ["32-Unit Slow Recurrent SELF State & Body/Surprise Forecast", "z_SELF ← 0.95 z_SELF + 0.05 tanh(W_in x_12), pred_5 = W_out z_SELF", "Joint Body+Bus+Kappa → Persistent Selfhood"],
           ["SELF Viability Foresight & Risk-Averse Caution Drive", "caution = clamp(0.25 + 5(atpEMA - pred_ATP), 0, 1)", "Foreseen Energy Drop → Shrinks Exploration"],
@@ -1935,7 +1935,7 @@
           ["Endogenous 120-Tick Hook Value Learning & Sandbox Audit", "val_k += 0.2((now_{t+120} - base_t) - val_k), domeSandbox(rateLimit=1/60t)", "Natural Sleep/Hunger Outcome → Hook Utility"]
         ]
       },
-      { id: 55, code: "LIFE-AFFECT", name: "LIFE-100 Group VIII: Panksepp 7 Emotions, Russell Circumplex Mood, Attitudes & Heritable Persona", repo: "Asmodensius-v40 (organism/affect.ts: 7 Emotions, Fast/Slow Mood, Persona, Dysreg)",
+      { id: 55, code: "LIFE-AFFECT", name: "LIFE-100 Group VIII: Panksepp 7 Emotions, Russell Circumplex Mood, Attitudes & Heritable Persona", repo: "internal TypeScript reference prototype (organism/affect.ts: 7 Emotions, Fast/Slow Mood, Persona, Dysreg)",
         ops: [
           ["Fast Emotions 1–4: Fear, Delight, Frustration & Calm", "dFear = (re(1.5[NE-.35]_+ + .8[Cort-.45]_+ + 1-Int)-Fear)/15, Calm∝5HT(1-Ghr)", "Neuromods & Outcomes → 15-Tick Emotions"],
           ["Fast Emotions 5–7: Panksepp Play, Oxytocin Care & Grief/Disgust", "Play = Sated·Calm·(1-Fear), Care = Oxytocin·KinProx, Disgust = ToxinErr", "Sated Safety & Social Contact → Rich Affect"],
@@ -1949,7 +1949,7 @@
           ["Zero-Designer-Penalty Natural Consequence Architecture", "100% of affect inputs = body state, pain, energy, RPE or social contact", "Zero Artificial Rewards → Pure Embodied Life"]
         ]
       },
-      { id: 56, code: "LIFE-CYCLE", name: "LIFE-100 Group IX: Reproduction, Developmental Genome, Epigenetics, Parenting & Evolution", repo: "Asmodensius-v40 (develop.ts + Sexual Recombination, Epigenetics, Juvenile Care)",
+      { id: 56, code: "LIFE-CYCLE", name: "LIFE-100 Group IX: Reproduction, Developmental Genome, Epigenetics, Parenting & Evolution", repo: "internal TypeScript reference prototype (develop.ts + Sexual Recombination, Epigenetics, Juvenile Care)",
         ops: [
           ["Organism-Side Energy-Gated Reproduction & Provisioning", "Reproduce ⇔ (Fat > 480kJ ∧ ATP > 1.6 ∧ Integrity > 0.85), transfers 120kJ", "Surplus Adipose Energy → Offspring Birth"],
           ["Sexual Recombination & Moonlab Quantum-Sourced Mutation", "G_child = Crossover(G_A, G_B) + σ_mut(hedge) · Gauss(Moonlab_Q32)", "32-Qubit Born-Rule Draws → Genetic Variation"],
@@ -1963,7 +1963,7 @@
           ["Multi-Tab BroadcastChannel Migrant Exchange Protocol", "BroadcastChannel('omega_biodome').postMessage(snapshot_migrant)", "Cross-Tab Migration → Distributed Biosphere"]
         ]
       },
-      { id: 57, code: "LIFE-SOCIAL", name: "LIFE-100 Group X: Multi-Creature Biodome Social Ecology, Calls, Empathy, Predation & Culture", repo: "Asmodensius-v40 (5-Creature Dome, Social Stances, ToM Kalman, Signalling, Culture)",
+      { id: 57, code: "LIFE-SOCIAL", name: "LIFE-100 Group X: Multi-Creature Biodome Social Ecology, Calls, Empathy, Predation & Culture", repo: "internal TypeScript reference prototype (5-Creature Dome, Social Stances, ToM Kalman, Signalling, Culture)",
         ops: [
           ["5-Creature Shared Biodome Arena & Neighbor Contact Loop", "onContact(c_i, c_j): c_i.meet(c_j, feltValence_i), d_touch = 3 R_body", "Conspecific Encounters → Social Memory"],
           ["Associative Social Stance (others[id]) Approach/Avoid", "stance(id) = others[id]; approach max_id stance > 0, avoid min_id < 0", "Past Contact Valence → Social Affiliation"],
@@ -1977,7 +1977,7 @@
           ["Closed Multi-Creature Biodome Energy & Nutrient Balance", "E_dome_total = Σ_c E_creature(c) + E_sites + E_detritus = const", "Full Ecological First-Law Conservation"]
         ]
       },
-      { id: 58, code: "NOVEL100-A-E", name: "NOVEL-100 Part 1 (N01–N50): Quantum-Metabolic Clocks, Free-Wont, Lucid Dreams & Self-Surgery", repo: "Asmodensius-v40 (creatures/001/NOVEL-100.md N01-N50 Live Implementations)",
+      { id: 58, code: "NOVEL100-A-E", name: "NOVEL-100 Part 1 (N01–N50): Quantum-Metabolic Clocks, Free-Wont, Lucid Dreams & Self-Surgery", repo: "internal TypeScript reference prototype (creatures/001/NOVEL-100.md N01-N50 Live Implementations)",
         ops: [
           ["N01–N05 Berry-Phase Clock, QGT Plasticity & Zeno Freeze", "φ_Berry = ∮ ⟨ψ|i∇_θ|ψ⟩ dθ drives anticipatory insulin when SCN lesioned", "Topological Quantum Phase → Metabolic Clock"],
           ["N06–N10 Decoherence Sleep Drive, Tunnel Escape & Bell Bond", "dS_quantum ∝ (1 - Tr(ρ²_MPS)), Bell pair coordinates peer foraging", "Quantum Purity Decay → Adenosine Process S"],
@@ -1991,7 +1991,7 @@
           ["N46–N50 Markov-Blanket Fortification & Memory Sacrifice", "Under Phase-III starvation: prune peripheral wSite first, preserve SELF last", "Ordered Graceful Cognitive Triage"]
         ]
       },
-      { id: 59, code: "NOVEL100-F-J", name: "NOVEL-100 Part 2 (N51–N100): Ecological Engineering, Cryptobiosis & High-Weirdness A-Life", repo: "Asmodensius-v40 (creatures/001/NOVEL-100.md N51-N100 Live Implementations)",
+      { id: 59, code: "NOVEL100-F-J", name: "NOVEL-100 Part 2 (N51–N100): Ecological Engineering, Cryptobiosis & High-Weirdness A-Life", repo: "internal TypeScript reference prototype (creatures/001/NOVEL-100.md N51-N100 Live Implementations)",
         ops: [
           ["N51–N55 Resource Farming, Medicinal Botany & Pheromone Crypto", "Seed 0.2kJ at site k to boost regrowth; harvest anti-inflam site when sick", "Ecological Cultivation → Niche Engineering"],
           ["N56–N60 Microbiome Trading, Ventriloquism & Grave Grief", "Grooming transfers 5-HT gut flora; detritus triggers grief & avoidance", "Symbiotic & Thanatological Ethology"],
@@ -2005,7 +2005,7 @@
           ["N96–N100 Criticality Homeostat (σ=1) & Terminal Compression", "Self-tunes E/I to branching σ=1.00; compresses life episodes into seed", "Omega-Point Convergence → Lineage Immortality"]
         ]
       },
-      { id: 60, code: "FOUNDATIONS-100", name: "Foundations-100 & Multi-Substrate Integration (JS + RV32I + Eshkol + Moonlab + WebGL2 + WebAudio)", repo: "Asmodensius-v40 (roadmap/capabilities.tsv F01-F100 + OMEGA-3000 Closure)",
+      { id: 60, code: "FOUNDATIONS-100", name: "Foundations-100 & Multi-Substrate Integration (JS + RV32I + Eshkol + Moonlab + WebGL2 + WebAudio)", repo: "internal TypeScript reference prototype (roadmap/capabilities.tsv F01-F100 + OMEGA-3000 Closure)",
         ops: [
           ["F01–F10 Limb Self-Repair, Autocatalytic Closure & Wake-Sleep", "Bongard forward-model retargeting + Ono-Ikegami metabolic closure", "Damaged Limb Chain → Autonomous Gait Recovery"],
           ["F11–F20 DishBrain One-Shot Avoidance, ToM & Counterfactuals", "One noxious contact generalizes via color×shape binding; counterfactual SELF", "Embodied Learning → Zero-Shot Generalization"],
